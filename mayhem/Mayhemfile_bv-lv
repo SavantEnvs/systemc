@@ -1,0 +1,11 @@
+project: savantenvs/systemc
+target: bv-lv
+
+cmds:
+  - cmd: /mayhem/fuzz_bv_lv
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bv-lv/testsuite

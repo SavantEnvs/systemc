@@ -1,0 +1,11 @@
+project: savantenvs/systemc
+target: int-string
+
+cmds:
+  - cmd: /mayhem/fuzz_int_string
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/int-string/testsuite

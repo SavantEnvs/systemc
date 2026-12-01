@@ -1,0 +1,11 @@
+project: savantenvs/systemc
+target: fxval
+
+cmds:
+  - cmd: /mayhem/fuzz_fxval
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fxval/testsuite

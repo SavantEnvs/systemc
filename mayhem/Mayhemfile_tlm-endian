@@ -1,0 +1,11 @@
+project: savantenvs/systemc
+target: tlm-endian
+
+cmds:
+  - cmd: /mayhem/fuzz_tlm_endian
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tlm-endian/testsuite
